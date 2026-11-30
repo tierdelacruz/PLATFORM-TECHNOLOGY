@@ -1,0 +1,21 @@
+TESTING EVIDENCE - PT 101 Final Project, Topic 1 (CPU Scheduling)
+======================================================================
+
+Test Case 1 - FCFS (all arrive at 0)
+----------------------------------------------------------------------
+Input: P1(AT=0, BT=24, Prio=0), P2(AT=0, BT=3, Prio=0), P3(AT=0, BT=3, Prio=0)
+
+Expected Gantt: [P1 0-24] [P2 24-27] [P3 27-30]
+Actual   Gantt: [P1 0-24] [P2 24-27] [P3 27-30]   PASS
+
+|  P1 |  P2 |  P3 |
+0     24    27    30
+
+Process  Expected CT/TAT/WT/RT     Actual CT/TAT/WT/RT       Result
+P1       (24, 24, 0, 0)            (24, 24, 0, 0)            PASS
+P2       (27, 27, 24, 24)          (27, 27, 24, 24)          PASS
+P3       (30, 30, 27, 27)          (30, 30, 27, 27)          PASS
+
+Expected averages (TAT, WT, RT): (27.0, 17.0, 17.0)
+Actual   averages (TAT, WT, RT): (27.0, 17.0, 17.0)   PASS
+RESULT: PASSED
