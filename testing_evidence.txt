@@ -19,3 +19,45 @@ P3       (30, 30, 27, 27)          (30, 30, 27, 27)          PASS
 Expected averages (TAT, WT, RT): (27.0, 17.0, 17.0)
 Actual   averages (TAT, WT, RT): (27.0, 17.0, 17.0)   PASS
 RESULT: PASSED
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Test Case 3 - SRTF preemptive (same data as Test Case 2)
+----------------------------------------------------------------------
+Input: P1(AT=0, BT=7, Prio=0), P2(AT=2, BT=4, Prio=0), P3(AT=4, BT=1, Prio=0), P4(AT=5, BT=4, Prio=0)
+
+Expected Gantt: [P1 0-2] [P2 2-4] [P3 4-5] [P2 5-7] [P4 7-11] [P1 11-16]
+Actual   Gantt: [P1 0-2] [P2 2-4] [P3 4-5] [P2 5-7] [P4 7-11] [P1 11-16]   PASS
+
+|  P1 |  P2 |  P3 |  P2 |  P4 |  P1 |
+0     2     4     5     7     11    16
+
+Process  Expected CT/TAT/WT/RT     Actual CT/TAT/WT/RT       Result
+P1       (16, 16, 9, 0)            (16, 16, 9, 0)            PASS
+P2       (7, 5, 1, 0)              (7, 5, 1, 0)              PASS
+P3       (5, 1, 0, 0)              (5, 1, 0, 0)              PASS
+P4       (11, 6, 2, 2)             (11, 6, 2, 2)             PASS
+
+Expected averages (TAT, WT, RT): (7.0, 3.0, 0.5)
+Actual   averages (TAT, WT, RT): (7.0, 3.0, 0.5)   PASS
+RESULT: PASSED
+
+
