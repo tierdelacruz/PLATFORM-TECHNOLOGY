@@ -56,6 +56,26 @@ P2       (7, 5, 1, 0)              (7, 5, 1, 0)              PASS
 P3       (5, 1, 0, 0)              (5, 1, 0, 0)              PASS
 P4       (11, 6, 2, 2)             (11, 6, 2, 2)             PASS
 
+Test Case 4 - Priority NON-preemptive with CPU idle time
+----------------------------------------------------------------------
+Input: P1(AT=0, BT=5, Prio=3), P2(AT=1, BT=3, Prio=1), P3(AT=2, BT=2, Prio=4), P4(AT=12, BT=2, Prio=2)
+
+Expected Gantt: [P1 0-5] [P2 5-8] [P3 8-10] [Idle 10-12] [P4 12-14]
+Actual   Gantt: [P1 0-5] [P2 5-8] [P3 8-10] [Idle 10-12] [P4 12-14]   PASS
+
+|  P1 |  P2 |  P3 | Idle |  P4 |
+0     5     8     10     12    14
+
+Process  Expected CT/TAT/WT/RT     Actual CT/TAT/WT/RT       Result
+P1       (5, 5, 0, 0)              (5, 5, 0, 0)              PASS
+P2       (8, 7, 4, 4)              (8, 7, 4, 4)              PASS
+P3       (10, 8, 6, 6)             (10, 8, 6, 6)             PASS
+P4       (14, 2, 0, 0)             (14, 2, 0, 0)             PASS
+
+Expected averages (TAT, WT, RT): (5.5, 2.5, 2.5)
+Actual   averages (TAT, WT, RT): (5.5, 2.5, 2.5)   PASS
+RESULT: PASSED
+
 Expected averages (TAT, WT, RT): (7.0, 3.0, 0.5)
 Actual   averages (TAT, WT, RT): (7.0, 3.0, 0.5)   PASS
 RESULT: PASSED
