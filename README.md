@@ -2,7 +2,7 @@
 
 **PT 101 – Platform Technologies · Final Project · Topic 1**
 CPU Scheduling: **FCFS, SJF (non-preemptive), SRTF (preemptive), Priority (preemptive or non-preemptive)**
-Language: Python 3.8+ (no extra libraries needed)
+Language: Python 3.8+ 
 
 Deomampo, Dela Cruz, Maningas, Rosete, Adao
 
