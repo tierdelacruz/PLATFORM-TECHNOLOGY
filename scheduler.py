@@ -1,4 +1,9 @@
+import re
+from dataclasses import dataclass, field
+from typing import List, Tuple
 
+ALGORITHMS = ["FCFS", "SJF", "SRTF", "Priority"]
+TIE_RULES = ["arrival", "pid"]
 # --------------------------------------------------------------------------
 # Data classes
 # --------------------------------------------------------------------------
