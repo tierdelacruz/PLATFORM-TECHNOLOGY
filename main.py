@@ -4,7 +4,7 @@ from scheduler import (Process, SAMPLE_DATA, run_algorithm, compare_all,
 
 LINE = "=" * 60
 
-# ---------------------------------------------------------------- input helpers
+# ---------------------------------------------------------------- ito ang input helpers
 def ask_int(prompt, minimum=None):
     while True:
         text = input(prompt).strip()
@@ -61,7 +61,7 @@ def print_input(procs, tie):
     print("Tie-breaking rule:", "earlier arrival, then input order" if tie == "arrival"
           else "smaller process ID")
 
-# ---------------------------------------------------------------- output helpers
+# ----------------------------------------------------------------ito ang output helpers
 def print_result(r):
     print("\n" + LINE)
     print(f"CPU SCHEDULING - {r.algorithm.upper()}")
@@ -86,7 +86,7 @@ def print_comparison(procs, tie, prio_pre):
         print(f"{r.algorithm:<28}{r.avg_tat:>9.2f}{r.avg_wt:>9.2f}{r.avg_rt:>9.2f}")
     print("\n" + summary)
 
-# ---------------------------------------------------------------- menu
+# ---------------------------------------------------------------- ito iddisplay na menu
 def menu():
     print(LINE)
     print("CPU SCHEDULING SIMULATOR")
