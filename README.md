@@ -19,8 +19,6 @@ Deomampo, Dela Cruz, Maningas, Rosete, Adao
 | `testing_evidence.txt` | Saved output of the tests. |
 
 
-If the window version says `No module named tkinter`: on Windows/macOS reinstall Python from python.org (tick "tcl/tk");
-on Ubuntu/Debian run `sudo apt install python3-tk`.
 
 ## 2. Inputs
 
