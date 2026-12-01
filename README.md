@@ -1,4 +1,4 @@
-# CPU Scheduling Simulator – User Guide
+# PySched – User Guide
 
 **PT 101 – Platform Technologies · Final Project · Topic 1**
 CPU Scheduling: **FCFS, SJF (non-preemptive), SRTF (preemptive), Priority (preemptive or non-preemptive)**
