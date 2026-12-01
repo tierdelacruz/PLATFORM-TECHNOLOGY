@@ -13,7 +13,7 @@ TIE_TEXT = {"Earlier arrival, then input order": "arrival", "Smaller process ID"
 class App(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title("CPU Scheduling Simulator - FCFS, SJF, SRTF, Priority")
+        self.title("PySched")
         self.geometry("900x760")
         self.minsize(820, 700)
         self._build_options()
