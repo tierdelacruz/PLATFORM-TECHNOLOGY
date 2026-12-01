@@ -93,8 +93,3 @@ Result: **5 of 5 passed** (see `testing_evidence.txt`).
 
 
 
-## 11. Group requirements still to do
-
-* Upload the source code to a **GitHub repository** (the code is organized and commented).
-* Fill in the **contribution record** in the instructor's Google Spreadsheet.
-* Write the group's own **references / disclosure** of tools and assistance used, as the guidelines require.
