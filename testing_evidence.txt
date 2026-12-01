@@ -20,25 +20,25 @@ Expected averages (TAT, WT, RT): (27.0, 17.0, 17.0)
 Actual   averages (TAT, WT, RT): (27.0, 17.0, 17.0)   PASS
 RESULT: PASSED
 
+Test Case 2 - SJF non-preemptive (tie: P2 and P4 both BT 4)
+----------------------------------------------------------------------
+Input: P1(AT=0, BT=7, Prio=0), P2(AT=2, BT=4, Prio=0), P3(AT=4, BT=1, Prio=0), P4(AT=5, BT=4, Prio=0)
 
+Expected Gantt: [P1 0-7] [P3 7-8] [P2 8-12] [P4 12-16]
+Actual   Gantt: [P1 0-7] [P3 7-8] [P2 8-12] [P4 12-16]   PASS
 
+|  P1 |  P3 |  P2 |  P4 |
+0     7     8     12    16
 
+Process  Expected CT/TAT/WT/RT     Actual CT/TAT/WT/RT       Result
+P1       (7, 7, 0, 0)              (7, 7, 0, 0)              PASS
+P2       (12, 10, 6, 6)            (12, 10, 6, 6)            PASS
+P3       (8, 4, 3, 3)              (8, 4, 3, 3)              PASS
+P4       (16, 11, 7, 7)            (16, 11, 7, 7)            PASS
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Expected averages (TAT, WT, RT): (8.0, 4.0, 4.0)
+Actual   averages (TAT, WT, RT): (8.0, 4.0, 4.0)   PASS
+RESULT: PASSED
 
 Test Case 3 - SRTF preemptive (same data as Test Case 2)
 ----------------------------------------------------------------------
@@ -59,5 +59,4 @@ P4       (11, 6, 2, 2)             (11, 6, 2, 2)             PASS
 Expected averages (TAT, WT, RT): (7.0, 3.0, 0.5)
 Actual   averages (TAT, WT, RT): (7.0, 3.0, 0.5)   PASS
 RESULT: PASSED
-
 
